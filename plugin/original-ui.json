@@ -14,8 +14,20 @@
   },
   "adaptations": {
     "i18n.js": {
-      "sha256": "05558760b6886a7469043d74d91c70946d8f16292318e8d247d7043c0e1c54b2",
-      "reason": "Follow the shared Core language without origin-local preferences; bind interface text separately from user content."
+      "sha256": "2c40df2be50f03966a7e415cdfc1abf5fbeae13e67f905ce21fb4e1706848394",
+      "reason": "Bind plugin-owned interface text to the shared Core language, preserve literal user data, and retain asynchronous Core dialogs."
+    },
+    "companion-hub.js": {
+      "sha256": "8867340aadf60a88ff3822a0c2b3d7086c599310271c4e9ba23a4e71a7a73684",
+      "reason": "Bind plugin-owned interface text to the shared Core language, preserve literal user data, and retain asynchronous Core dialogs."
+    },
+    "companion-client.js": {
+      "sha256": "bf9b7b52690cd39812ed916d57b58be0d4ef976706146e669c69afc456887b48",
+      "reason": "Bind plugin-owned interface text to the shared Core language, preserve literal user data, and retain asynchronous Core dialogs."
+    },
+    "brain.js": {
+      "sha256": "1b1fce59e129173e46a616d6a956e819c9b485b2e94fdf30502566311a8fcee0",
+      "reason": "Bind plugin-owned interface text to the shared Core language, preserve literal user data, and retain asynchronous Core dialogs."
     }
   }
 }
